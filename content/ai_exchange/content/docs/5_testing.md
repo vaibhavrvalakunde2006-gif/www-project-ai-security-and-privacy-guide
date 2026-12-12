@@ -4,6 +4,16 @@ title: 5. AI security testing
 heroTitle: "AI security testing"
 heroText: "AI security tests simulate adversarial behaviours to uncover vulnerabilities, weaknesses and risks in AI systems."
 weight: 6
+last_reviewed: "2026-12-12"
+version: 1
+framework_versions:
+  - name: "OWASP AI Testing Guide"
+    version: "1.0"
+    released: "2025-11-26"
+    url: "https://owasp.github.io/www-project-ai-testing-guide/"
+  - name: "CSA Agentic AI Red Teaming Guide"
+    released: "2025-05-28"
+    url: "https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide/"
 ---
 > Category: discussion  
 > Permalink: https://owaspai.org/go/testing
@@ -26,8 +36,8 @@ This section discusses:
 - a review of tools, divided into tools for Predictive AI and tools for Generative AI.
 
 **References on AI security testing**:
-- [Agentic AI red teaming guide](https://cloudsecurityalliance.org/download/artifacts/agentic-ai-red-teaming-guide) - a collaboration between the CSA and the AI Exchange.
-- [OWASP AI security testing guide](https://owasp.org/www-project-ai-testing-guide/)
+- [Agentic AI red teaming guide](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide/) (CSA, released 2025-05-28) - a collaboration between the CSA and the AI Exchange.
+- [OWASP AI security testing guide](https://owasp.github.io/www-project-ai-testing-guide/) (AITG v1.0, released 2025-11-26).
 
 
 ## 5.2 Threats to test for
@@ -164,7 +174,7 @@ Prioritise findings by: authorization impact (does this cross a trust boundary),
 
 **References**
 - [OWASP Cheat Sheet: RAG Security](https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html)
-- [OWASP AI Testing Guide](https://owasp.org/www-project-ai-testing-guide/)
+- [OWASP AI Testing Guide v1.0](https://owasp.github.io/www-project-ai-testing-guide/) (released 2025-11-26).
 - See [prompt injection testing](/go/testingpromptinjection) above for payload construction and detection pairing — reused directly for the retrieval-channel tests here.
 - [retrieval-scope-tester](https://github.com/vishnu-77/retrieval-scope-tester) — an external reference implementation of the retrieval-scope enforcement approach above (not an OWASP project).
 
