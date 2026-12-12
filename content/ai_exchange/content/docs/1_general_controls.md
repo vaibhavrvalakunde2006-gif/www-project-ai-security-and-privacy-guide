@@ -667,6 +667,7 @@ Classify agent actions by **risk tier** before deployment and assign oversight r
 - Test human oversight under adversarial conditions — urgency-driven bypass, approval-fatigue sequences, and multi-step normalisation before critical actions — as part of the [testing programme](/go/testing).
 - For checks that require accountability and/or more expertise and common sense, present the behaviour for a **human** to approve. This can be the result of a logic rule that in specific circumstances escalates to a human-in-the-loop.
 - Ensure that the **human oversight is appropriate**: the human is qualified, instructed, motivated, and not suffering from so-called _approval fatigue_: the result of having to approve many actions that are mostly in order.
+- **Review supporting evidence before approval:** Give the reviewer access to the authoritative records needed to assess the proposed action, not only the AI-generated recommendation or a summary. Check that the evidence is current, relevant to the same customer and transaction, and reconciled across systems; identify prior actions or adjustments that could change the decision. The reviewer must have authority for the action and enough context to challenge, revise, defer, or reject it. Record the evidence considered, any discrepancy and its resolution, and the final disposition. If the underlying records or proposed parameters change after review, require a new review tied to the updated action.
 
 
 
